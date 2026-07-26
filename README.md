@@ -2,7 +2,7 @@
 
 AI/ML system that learns normal user/device access behavior and flags anomalies 
 (brute force, impossible travel, credential stuffing, lateral movement) in near 
-real-time with an explainable risk score.
+real-time with an explainable risk score. 
 
 ## Quick Start
 ```bash
@@ -26,5 +26,7 @@ Precision: 0.50 | Recall: 0.44 | AUC-ROC: 0.84 (on synthetic test data)
 - `data_gen.py` — synthetic data generator
 - `model_train.py` — feature engineering + Isolation Forest training
 - `app.py` — Streamlit dashboard
+- `notebooks/` — exploratory analysis and experimentation
+
 
 Built for the HoneyWell Campus Challenge.
